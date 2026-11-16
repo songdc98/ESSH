@@ -1,0 +1,15 @@
+torch==2.11.0
+triton==3.6.0
+numpy
+tiktoken==0.14.0
+transformers==4.55.4
+datasets==3.6.0
+lm_eval==0.4.9.1
+pyarrow
+mamba_ssm @ git+https://github.com/state-spaces/mamba@e9594ce1c732d97440f0332fdc43170a2294dbfa
+causal-conv1d==1.7.0
+tilelang==0.1.14
+nvidia-cutlass-dsl==4.8.0
+quack-kernels==0.6.5
+flash-linear-attention==0.5.2
+fla-core==0.5.2

@@ -1,0 +1,246 @@
+{
+  "models": {
+    "large_essh_T1": {
+      "name": "large_essh_T1",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 2,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 474479304
+    },
+    "large_essh_T2": {
+      "name": "large_essh_T2",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 4,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 574901715
+    },
+    "large_essh_T3": {
+      "name": "large_essh_T3",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 7,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 716138295
+    },
+    "large_essh_T4": {
+      "name": "large_essh_T4",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 10,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 827570754
+    },
+    "large_essh_T5": {
+      "name": "large_essh_T5",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 13,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 931219188
+    },
+    "large_essh_T6": {
+      "name": "large_essh_T6",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 17,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 1075681791
+    },
+    "large_essh_T7": {
+      "name": "large_essh_T7",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 20,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 1168320177
+    },
+    "large_essh_T8": {
+      "name": "large_essh_T8",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 24,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 1290762684
+    },
+    "large_essh_T9": {
+      "name": "large_essh_T9",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 28,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 1416431214
+    },
+    "large_essh_T10": {
+      "name": "large_essh_T10",
+      "implementation": "essh",
+      "tokenizer": "llama31",
+      "weights": "random weights, seed 1234",
+      "random_parent_cfg": "config/essh_1p5b_cfg.json",
+      "capacity": 32,
+      "expected_cfg": {
+        "swa_layers": [
+          15,
+          22,
+          27
+        ],
+        "swa_window": 2048,
+        "vocab_size": 128256,
+        "d_model": 2048,
+        "n_layers": 28,
+        "k_max": 32
+      },
+      "parameters": 1531089696
+    },
+    "m2step": {
+      "name": "m2step",
+      "tokenizer": "llama31",
+      "implementation": "m2step",
+      "parameters": 1525999872
+    },
+    "m3siso": {
+      "name": "m3siso",
+      "tokenizer": "llama31",
+      "implementation": "m3siso",
+      "parameters": 1534915072
+    },
+    "m3mimo": {
+      "name": "m3mimo",
+      "tokenizer": "llama31",
+      "implementation": "m3mimo",
+      "parameters": 1526657536
+    },
+    "tfpp": {
+      "name": "tfpp",
+      "tokenizer": "llama31",
+      "implementation": "tfpp",
+      "parameters": 1536280576
+    }
+  },
+  "validation": {
+    "llama31": {
+      "file": "data/fineweb_edu_llama31_val.uint32",
+      "dtype": "<u4",
+      "sha256": "f1b4681be898dd3bd60ec5332dae281dc82b8a435ab25c720a3d0b0f520afeb2",
+      "override_env": "ESSH_BENCH_LLAMA_VAL"
+    }
+  }
+}
